@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#183b4b">
+<title>Snowy Christmas Village</title>
+<style>
+*{box-sizing:border-box} :root{font-family:system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;color:#f8f4e9;background:#142f3b}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#315d68,#142f3b 65%)}button,input,select{font:inherit}button{border:1px solid #ffffff40;background:#315967;color:#fff;border-radius:12px;padding:10px 13px;font-weight:750;cursor:pointer;box-shadow:0 3px 0 #102a34}button:active{transform:translateY(2px);box-shadow:none}.hidden{display:none!important}.topbar{height:48px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;background:#102934dd;border-bottom:1px solid #ffffff20}.brand{font-weight:900;letter-spacing:1px;color:#f5d58b;font-size:13px}.status{display:flex;gap:10px;font-size:11px;color:#d8e7df}.screen{width:100%;max-width:1050px;margin:auto}.setup-card{margin:18px auto;padding:22px 18px;max-width:560px;width:calc(100% - 24px);background:#f8f0df;color:#29434a;border:5px solid #d7b879;border-radius:22px;box-shadow:0 12px 40px #071d27aa}.eyebrow{text-align:center;color:#b15b5d;font-size:11px;letter-spacing:3px;font-weight:900}h1{text-align:center;margin:7px 0;font-size:27px;color:#244a50}.setup-card p{text-align:center;font-size:13px;margin:0 0 15px}.setup-card label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:800}.setup-card input,.setup-card select{width:100%;padding:10px;border:1px solid #c8b99b;border-radius:9px;background:#fffdf8;color:#30444a}.preview-wrap{display:flex;justify-content:center;padding:14px}.avatar{position:relative;width:32px;height:43px;image-rendering:pixelated}.avatar.large{transform:scale(2.15);margin:12px 0 18px}.avatar .face{position:absolute;z-index:2;top:13px;left:3px;width:26px;height:14px;background:#f5c99f;color:#4b3530;text-align:center;font-size:10px;line-height:14px;border-radius:5px}.avatar .hair{position:absolute;z-index:3;top:5px;left:2px;width:28px;height:13px;background:#583b35;border-radius:7px 7px 2px 2px}.avatar .body{position:absolute;top:27px;left:3px;width:26px;height:15px;background:#d84d5d;border:2px solid #f1d9a6;border-radius:4px}.avatar .hair.long{height:24px;border-radius:8px 8px 4px 4px}.avatar .hair.curl{height:16px;border-radius:10px 8px 5px 5px;box-shadow:-4px 3px 0 currentColor,4px 3px 0 currentColor}.avatar .hair.hat{background:#d84d5d;border-top:6px solid #fff;border-radius:8px 8px 0 0}.custom-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.primary{width:100%;margin-top:16px;background:#b74f58;padding:13px;border:0;font-size:15px}.hud{display:flex;align-items:center;justify-content:space-between;padding:8px;gap:8px}.hud-left{display:flex;gap:5px}.hud button{font-size:11px;padding:8px}.location{font-size:12px;color:#f4d58d;font-weight:800}#world-wrap{position:relative;margin:0 8px;border:5px solid #c9a66c;border-radius:13px;overflow:hidden;background:#244b4c;box-shadow:0 8px 20px #071b25}canvas{display:block;width:100%;height:auto;aspect-ratio:3/2;image-rendering:pixelated;touch-action:none}.hint{position:absolute;top:7px;left:50%;transform:translateX(-50%);font-size:10px;color:white;background:#17343dcc;padding:5px 9px;border-radius:20px;white-space:nowrap;pointer-events:none}#toast{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:#fff1c9;color:#684b39;padding:8px 12px;border-radius:10px;font-size:12px;font-weight:800;display:none;max-width:90%;text-align:center}.bottom{padding:8px 10px 12px}.speech{background:#f8f0df;color:#29434a;border:2px solid #d7b879;border-radius:12px;padding:8px 11px;display:flex;gap:8px;font-size:11px;min-height:40px}.speech span:first-child{font-weight:900;color:#ad5358;white-space:nowrap}.controls{display:flex;justify-content:space-between;align-items:center;padding-top:8px}.dpad{text-align:center}.dpad>div{display:flex;gap:4px}.dpad button{width:38px;height:33px;padding:3px}.quick{display:flex;gap:7px}.quick button{font-size:11px}.modal{position:fixed;inset:0;background:#061b24cc;z-index:10;display:grid;place-items:center;padding:14px}.modal-card{position:relative;background:#f8f0df;color:#29434a;border:4px solid #d7b879;border-radius:18px;padding:22px 16px 16px;width:min(500px,100%);max-height:82vh;overflow:auto}.modal-card h2{margin:0 0 12px;color:#a64d55;font-size:20px}.close{position:absolute;right:9px;top:8px;background:#a64d55;padding:5px 9px}.gift-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.gift{background:#fff9ed;border:1px solid #decba7;border-radius:10px;padding:8px 3px;text-align:center;font-size:11px}.gift b{display:block;font-size:23px}.muted{font-size:12px;color:#66777a}.modal-card textarea{width:100%;min-height:70px;border:1px solid #cbb997;border-radius:9px;padding:9px}.message{padding:9px;background:#fff9ed;border-radius:9px;margin:7px 0;font-size:13px}.message small{display:block;color:#9a6a62;margin-top:4px}@media(min-width:700px){#world-wrap{margin:0 16px}.bottom{display:flex;align-items:center;gap:15px}.speech{flex:1}.controls{gap:15px}.setup-card{margin-top:35px}}@media(max-width:380px){.hud button{font-size:10px;padding:7px 6px}.quick button{padding:8px 7px}.speech{font-size:10px}.custom-grid{gap:7px}}
+</style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar">
+    <div class="brand">❄ SNOWY VILLAGE</div>
+    <div class="status"><span id="date"></span><span id="clock"></span></div>
+  </header>
+  <section id="setup" class="screen">
+    <div class="setup-card">
+      <div class="eyebrow">A LITTLE CHRISTMAS WORLD</div><h1>나만의 겨울 마을</h1>
+      <p>닉네임과 캐릭터를 꾸미고, 반짝이는 마을을 탐험해 봐!</p>
+      <label>닉네임 <input id="nickname" maxlength="10" placeholder="산타의 친구"></label>
+      <div class="preview-wrap"><div id="preview" class="avatar large"><span class="hair"></span><span class="face">•ᴗ•</span><span class="body"></span></div></div>
+      <div class="custom-grid">
+        <label>헤어스타일<select id="hair"><option value="bob">단발</option><option value="long">긴 머리</option><option value="curl">곱슬</option><option value="hat">산타 모자</option></select></label>
+        <label>헤어 색상<select id="hairColor"><option value="#583b35">초코 브라운</option><option value="#24232c">블랙</option><option value="#d49b55">골드</option><option value="#c76b7d">핑크</option><option value="#8b9dce">라벤더</option></select></label>
+        <label>의상<select id="outfit"><option value="#d84d5d">루돌프 레드</option><option value="#4e8b79">포레스트 그린</option><option value="#6688bd">눈꽃 블루</option><option value="#a47ab8">라벤더 니트</option><option value="#e0a64e">쿠키 브라운</option></select></label>
+        <label>액세서리<select id="accessory"><option value="scarf">목도리</option><option value="bell">방울</option><option value="none">없음</option><option value="bow">리본</option><option value="muffler">귀마개</option></select></label>
+        <label>눈 모양<select id="eyes"><option value="•ᴗ•">초롱초롱</option><option value="◕‿◕">웃는 눈</option><option value="˙ᴗ˙">순한 눈</option><option value="^ᴗ^">반달 눈</option></select></label>
+        <label>펫<select id="pet"><option value="🐧">펭귄</option><option value="🐻">아기곰</option><option value="🦌">아기 루돌프</option><option value="🐱">고양이</option><option value="none">없음</option></select></label>
+      </div>
+      <button id="start" class="primary">마을로 출발하기 ✨</button>
+    </div>
+  </section>
+  <main id="game" class="screen hidden">
+    <div class="hud">
+      <div class="hud-left"><button id="mapBtn">🗺 지도</button><button id="collectionBtn">🎁 수집함</button><button id="bookBtn">📖 도감</button><button onclick="board()">💌 게시판</button></div>
+      <div class="location" id="location">중앙 광장</div>
+    </div>
+    <div id="world-wrap"><canvas id="world" width="960" height="640"></canvas><div class="hint" id="hint">화면을 누르거나 방향키로 이동해 봐!</div><div id="toast"></div></div>
+    <div class="bottom">
+      <div class="speech"><span id="speaker">마을 안내</span><span id="dialogue">어서 와! 마을 곳곳에 숨겨진 선물을 찾아봐.</span></div>
+      <div class="controls"><div class="dpad"><button data-dir="up">▲</button><div><button data-dir="left">◀</button><button data-dir="down">▼</button><button data-dir="right">▶</button></div></div><div class="quick"><button id="interact">✨ 상호작용</button><button id="music">♫ BGM 켜기</button></div></div>
+    </div>
+  </main>
+</div>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="close" id="close">✕</button><div id="modalContent"></div></div></div>
+<script>
+const $=id=>document.getElementById(id), canvas=$('world'),ctx=canvas.getContext('2d');
+const gifts=[['🎀','눈꽃 리본'],['🧸','미니 곰인형'],['🍪','진저 쿠키'],['🧦','크리스마스 양말'],['🔔','은빛 방울'],['🕯️','향초'],['🧤','포근한 장갑'],['🍫','핫초코'],['⭐','별 장식'],['🎄','미니 트리'],['🧣','체크 목도리'],['🧁','눈사람 컵케이크'],['🪄','반짝 지팡이'],['🛷','장난감 썰매'],['🧩','눈꽃 퍼즐'],['💌','비밀 편지'],['🦌','루돌프 배지'],['❄️','눈 결정'],['🎧','겨울 플레이리스트'],['🏮','미니 랜턴']];
+let player={x:480,y:370,nick:'눈송이',hair:'bob',hairColor:'#583b35',outfit:'#d84d5d',accessory:'scarf',eyes:'•ᴗ•',pet:'🐧'},found=[],seen=[],tree=[],messages=JSON.parse(localStorage.getItem('snowMessages')||'[]'),inside=false,musicOn=false,audio=null,keys={},lastMove=0;
+const places=[{x:480,y:320,name:'중앙 광장',kind:'square'},{x:180,y:170,name:'눈꽃 우체통',kind:'mail'},{x:760,y:170,name:'선물 가게',kind:'gift'},{x:770,y:490,name:'따뜻한 오두막',kind:'house'},{x:190,y:490,name:'회전목마 거리',kind:'carousel'},{x:480,y:110,name:'크리스마스 트리',kind:'tree'}];
+function say(who,msg){$('speaker').textContent=who;$('dialogue').textContent=msg}
+function toast(t){$('toast').textContent=t;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2200)}
+function avatar(el){el.innerHTML=`<span class="hair ${player.hair}" style="background:${player.hairColor}"></span><span class="face">${player.eyes}</span><span class="body" style="background:${player.outfit}"></span>`;if(player.accessory!=='none'){let a=document.createElement('i');a.textContent=({scarf:'🧣',bell:'🔔',bow:'🎀',muffler:'🎧'})[player.accessory];a.style.cssText='position:absolute;z-index:4;top:25px;left:21px;font-size:11px;font-style:normal';el.append(a)}}
+function draw(){ctx.clearRect(0,0,960,640);ctx.fillStyle='#477b70';ctx.fillRect(0,0,960,640);
+ // snowy ground tiles
+ for(let y=0;y<640;y+=32)for(let x=0;x<960;x+=32){ctx.fillStyle=((x/32+y/32)%2)?'#e4eee4':'#dce9df';ctx.fillRect(x,y,31,31);ctx.fillStyle='#d0dfd8';ctx.fillRect(x+4,y+5,3,3)}
+ // paths
+ ctx.fillStyle='#c8b99b';ctx.fillRect(0,285,960,90);ctx.fillRect(435,0,90,640);ctx.fillRect(120,120,90,400);ctx.fillRect(730,120,90,400);
+ ctx.fillStyle='#e8d9bb';for(let i=0;i<960;i+=35){ctx.fillRect(i,326,18,5);ctx.fillRect(477,i,5,18)}
+ // trees and buildings
+ for(let i=0;i<28;i++){let x=(i*137+51)%930+10,y=(i*83+30)%610+10;if(Math.abs(x-player.x)<65&&Math.abs(y-player.y)<65)continue;treeDraw(x,y,.65)}
+ building(90,65,'🎅','산타 우체국');building(700,65,'🎁','선물 가게');building(700,520,'🏠','따뜻한 오두막');building(70,520,'🎠','회전목마 거리');
+ // plaza tree and carousel
+ treeDraw(480,105,1.55);ctx.fillStyle='#b94d58';ctx.beginPath();ctx.arc(480,320,65,0,Math.PI*2);ctx.fill();ctx.strokeStyle='#f3d58d';ctx.lineWidth=5;ctx.stroke();ctx.fillStyle='#fff0c7';ctx.font='20px sans-serif';ctx.fillText('MERRY',450,315);ctx.fillText('X-MAS',450,340);
+ ctx.fillStyle='#d8a84e';ctx.beginPath();ctx.arc(190,490,38,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff';ctx.font='26px sans-serif';ctx.fillText('🎠',171,500);
+ // lamps
+ for(let x of [260,390,570,660]){ctx.fillStyle='#493d40';ctx.fillRect(x,240,7,48);ctx.fillStyle='#ffdc83';ctx.beginPath();ctx.arc(x+3,236,10,0,Math.PI*2);ctx.fill();ctx.fillStyle='#fff4b8';ctx.beginPath();ctx.arc(x+3,236,4,0,Math.PI*2);ctx.fill()}
+ // gifts
+ [[300,420],[610,430],[330,170],[620,130],[850,340],[110,350],[550,520],[840,560]].forEach(([x,y],i)=>{if(!found.includes(i)){ctx.font='25px sans-serif';ctx.fillText('🎁',x,y)}});
+ // snow
+ for(let i=0;i<75;i++){let x=(i*97+performance.now()*.018)%960,y=(i*53+performance.now()*.035)%640;ctx.fillStyle='#fff';ctx.globalAlpha=.75;ctx.fillRect(x,y,3,3)}ctx.globalAlpha=1;
+ // player
+ ctx.fillStyle='#5b6c68';ctx.fillRect(player.x-10,player.y+20,22,5);ctx.fillStyle=player.hairColor;ctx.fillRect(player.x-12,player.y-17,24,13);ctx.fillStyle='#f3c59d';ctx.fillRect(player.x-9,player.y-9,18,16);ctx.fillStyle='#333';ctx.fillRect(player.x-5,player.y-3,3,3);ctx.fillRect(player.x+4,player.y-3,3,3);ctx.fillStyle=player.outfit;ctx.fillRect(player.x-11,player.y+7,22,17);ctx.fillStyle='#fff';ctx.fillRect(player.x-10,player.y+21,8,6);ctx.fillRect(player.x+3,player.y+21,8,6);ctx.fillStyle='#f5d58b';ctx.font='bold 13px sans-serif';ctx.textAlign='center';ctx.fillText(player.nick,player.x,player.y-25);ctx.textAlign='left';
+ if(player.pet!=='none'){ctx.font='20px sans-serif';ctx.fillText(player.pet,player.x+20,player.y+20)}
+ requestAnimationFrame(draw)}
+function treeDraw(x,y,s){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle='#6b4b3b';ctx.fillRect(-5,12,10,16);for(let j=0;j<3;j++){ctx.fillStyle=['#236b55','#1d5b4c','#174c42'][j];ctx.beginPath();ctx.moveTo(0,-38+j*18);ctx.lineTo(-25+j*5,18+j*7);ctx.lineTo(25-j*5,18+j*7);ctx.closePath();ctx.fill()}ctx.font='12px sans-serif';ctx.fillText('⭐',-7,-28);ctx.fillText('🔴',-20,7);ctx.fillText('🟡',10,19);ctx.restore()}
+function building(x,y,emoji,label){ctx.fillStyle='#a85d57';ctx.fillRect(x,y,145,90);ctx.fillStyle='#713f46';ctx.beginPath();ctx.moveTo(x-10,y);ctx.lineTo(x+72,y-42);ctx.lineTo(x+155,y);ctx.fill();ctx.fillStyle='#f4d9a4';ctx.fillRect(x+55,y+38,35,52);ctx.fillStyle='#fff';ctx.font='24px sans-serif';ctx.fillText(emoji,x+55,y+28);ctx.fillStyle='#fff3d7';ctx.font='11px sans-serif';ctx.fillText(label,x+25,y+105)}
+function move(dx,dy){player.x=Math.max(18,Math.min(942,player.x+dx));player.y=Math.max(25,Math.min(610,player.y+dy));$('location').textContent=nearest().name}
+function nearest(){return places.reduce((a,b)=>Math.hypot(player.x-a.x,player.y-a.y)<Math.hypot(player.x-b.x,player.y-b.y)?a:b)}
+function interact(){let p=nearest(),d=Math.hypot(player.x-p.x,player.y-p.y);if(d>115){say('마을 안내','조금 더 가까이 다가가서 상호작용해 봐!');return}
+ if(p.kind==='mail'){let lines=['오늘도 너의 하루에 작은 반짝임이 가득하길! 메리 크리스마스 🎄','너는 생각보다 훨씬 멋진 사람이라는 걸 잊지 마.','추운 날씨에도 마음만은 따뜻하게, 행복한 겨울 보내!','올해도 수고 많았어. 내년에는 더 많은 행운이 찾아오길!','눈처럼 조용히, 선물처럼 특별한 하루가 되길 ❄'];say('크리스마스 우체통',lines[Math.floor(Math.random()*lines.length)])}
+ else if(p.kind==='gift'){let g=gifts[Math.floor(Math.random()*gifts.length)];found.push(g[0]);say('선물 상자',`두근두근… ${g[0]} ${g[1]}을(를) 발견했어!`);toast('새로운 선물 발견! '+g[1])}
+ else if(p.kind==='house'){inside=!inside;showModal(`<h2>🏠 따뜻한 오두막</h2><p>벽난로 앞에서 잠시 쉬어가자.</p><div style="font-size:55px;text-align:center">🔥 🪵 🔥</div><p>포근한 겨울 분위기의 오리지널 멜로디를 재생할 수 있어.</p><button onclick="toggleMusic()">♫ 음악 켜기 / 끄기</button><button onclick="decorate()">🎄 트리 꾸미기</button>`)}
+ else if(p.kind==='tree'||p.kind==='square'){showModal(`<h2>🎄 나만의 크리스마스 트리</h2><p>장식을 하나씩 더해 보자!</p><div style="font-size:50px;text-align:center">🎄${tree.map(x=>x).join('')}</div><div class="gift-grid">${['⭐','🔴','🔔','🎀','💡','❄️'].map(x=>`<button onclick="addTree('${x}')">${x}</button>`).join('')}</div>`)}
+ else if(p.kind==='carousel'){say('회전목마 거리','빙글빙글 회전목마와 반짝이는 조명이 정말 예쁘지?')}
+}
+function showModal(html){$('modalContent').innerHTML=html;$('modal').classList.remove('hidden')}
+function closeModal(){$('modal').classList.add('hidden')}
+function addTree(x){tree.push(x);showModal(`<h2>🎄 트리 꾸미기</h2><div style="font-size:50px;text-align:center">🎄${tree.join('')}</div><p>장식이 추가됐어!</p><button onclick="closeModal()">완료</button>`)}
+function decorate(){closeModal();player.x=480;player.y=110;interact()}
+function collection(){showModal(`<h2>🎁 나의 선물 목록</h2><p>발견한 선물 ${found.length}개 / 20개</p><div class="gift-grid">${gifts.map(g=>`<div class="gift"><b>${found.includes(g[0])?g[0]:'❔'}</b>${found.includes(g[0])?g[1]:'아직 비밀!'}</div>`).join('')}</div>`)}
+function book(){showModal(`<h2>📖 크리스마스 도감</h2><p>마을을 탐험하며 특별한 친구와 장소를 발견해 봐!</p><div class="gift-grid">${[['🎅','산타'],['🦌','루돌프'],['⛄','눈사람'],['🐧','펭귄'],['🧝','꼬마 요정'],['🧸','곰돌이'],['🎠','회전목마'],['🏠','오두막']].map((g,i)=>`<div class="gift"><b>${seen.includes(i)?g[0]:'❔'}</b>${seen.includes(i)?g[1]:'탐험 필요'}</div>`).join('')}</div><p class="muted">장소 가까이 다가가면 도감에 기록돼.</p>`)}
+function map(){showModal(`<h2>🗺 마을 지도</h2><p>중앙 광장을 중심으로 마을을 둘러봐!</p><div class="gift-grid">${places.map(p=>`<button onclick="jump(${p.x},${p.y})">${p.name}</button>`).join('')}</div>`)}
+function jump(x,y){player.x=x;player.y=y;closeModal();$('location').textContent=nearest().name}
+function board(){showModal(`<h2>💌 익명 크리스마스 게시판</h2><p>이름 없이 따뜻한 한마디를 남겨 봐.</p><textarea id="postText" maxlength="100" placeholder="누군가에게 전하고 싶은 응원..."></textarea><button onclick="postMessage()">메시지 남기기</button><div>${messages.map(m=>`<div class="message">${escapeHtml(m)}<small>익명의 산타 · ❄</small></div>`).join('')}</div>`)}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function postMessage(){let t=$('postText').value.trim();if(!t)return;messages.unshift(t);messages=messages.slice(0,30);localStorage.setItem('snowMessages',JSON.stringify(messages));board();toast('따뜻한 메시지를 남겼어!')}
+function toggleMusic(){if(musicOn){if(audio)audio.close();audio=null;musicOn=false;$('music').textContent='♫ BGM 켜기';return}let AC=window.AudioContext||window.webkitAudioContext;if(!AC){toast('이 브라우저에서는 음악을 지원하지 않아.');return}audio=new AC();let notes=[523,659,784,659,587,698,880,784];let start=audio.currentTime;notes.forEach((n,i)=>{let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=n;g.gain.setValueAtTime(.0001,start+i*.32);g.gain.exponentialRampToValueAtTime(.045,start+i*.32+.04);g.gain.exponentialRampToValueAtTime(.0001,start+i*.32+.27);o.connect(g);g.connect(audio.destination);o.start(start+i*.32);o.stop(start+i*.32+.3)});musicOn=true;$('music').textContent='♫ BGM 끄기';toast('따뜻한 오리지널 멜로디 재생 중')}
+$('start').onclick=()=>{player.nick=$('nickname').value.trim()||'눈송이';['hair','hairColor','outfit','accessory','eyes','pet'].forEach(k=>player[k]=$(k).value);$('setup').classList.add('hidden');$('game').classList.remove('hidden');say(player.nick,'반가워! 마을을 자유롭게 탐험해 봐.');draw()};
+['hair','hairColor','outfit','accessory','eyes'].forEach(k=>$(k).onchange=()=>{player[k]=$(k).value;avatar($('preview'))});avatar($('preview'));
+$('interact').onclick=interact;$('collectionBtn').onclick=collection;$('bookBtn').onclick=book;$('mapBtn').onclick=map;$('close').onclick=closeModal;$('music').onclick=toggleMusic;
+document.querySelectorAll('[data-dir]').forEach(b=>b.addEventListener('pointerdown',e=>{e.preventDefault();let d=b.dataset.dir;move(d==='left'?-18:d==='right'?18:0,d==='up'?-18:d==='down'?18:0)}));
+window.addEventListener('keydown',e=>{let m={ArrowUp:[0,-12],w:[0,-12],ArrowDown:[0,12],s:[0,12],ArrowLeft:[-12,0],a:[-12,0],ArrowRight:[12,0],d:[12,0]};if(m[e.key]){e.preventDefault();move(...m[e.key])}if(e.key===' '){interact()}});
+canvas.addEventListener('pointerdown',e=>{let r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*960/r.width,y=(e.clientY-r.top)*640/r.height;let dx=x-player.x,dy=y-player.y;let len=Math.hypot(dx,dy)||1;move(dx/len*35,dy/len*35)});
+function tick(){let d=new Date();$('date').textContent=d.toLocaleDateString('ko-KR',{month:'long',day:'numeric',weekday:'short'});$('clock').textContent=d.toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit'});requestAnimationFrame(tick)}tick();
+
+</script>
+</body>
+</html>
